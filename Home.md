@@ -38,15 +38,15 @@ Note that I did not use any resources on how to emulate snake on an Arduino IDE.
 
 The code created only uses the additional FASTLED library, with all functions being basic IDE functions or self created ones. The main function of the code is found in the void loop. This portion detects the direction the lollipop controller is being held and sets the course for the snake. After a movement delay, the code then moves the snake in that direction on the matrix. Since the matrix uses an unorthodox numbering method for the leds, a 2-d array was created to navigate which led of the matrix is going to be the new snake head. The code uses many self-made functions to do certain tasks in order for the game experience to go smoothly. These functions include: 
 
-gameSetup: Sets up the kill barrier, redefines variables to default settings, spawns the snake and randomly spawns food. Afterward, the code awaits a button press before starting the game up.
+_gameSetup:_ Sets up the kill barrier, redefines variables to default settings, spawns the snake and randomly spawns food. Afterward, the code awaits a button press before starting the game up.
 
-generateFood: Pseudorandomly spawns where the food led will light up using randomSeed() function from arduino and an empty analog pin as input. The code will keep generating a random position for food so long as the position that it chooses is lit up ie the kill barrier. 
+_generateFood:_ Pseudorandomly spawns where the food led will light up using randomSeed() function from arduino and an empty analog pin as input. The code will keep generating a random position for food so long as the position that it chooses is lit up ie the kill barrier. 
 
-LEDAllOff: turns off all leds of the matrix.
+_LEDAllOff:_ turns off all leds of the matrix.
 
-checks: used to check if the snake ate food, touched the kill barrier, or touched itself. If food was eaten, new food is generated and the movement delay is reduced by 10%. If the snake died, the function sets the gameOver variable to true to end the game loop.
+_checks:_ used to check if the snake ate food, touched the kill barrier, or touched itself. If food was eaten, new food is generated and the movement delay is reduced by 10%. If the snake died, the function sets the gameOver variable to true to end the game loop.
 
-gameEnd: Completes the game over sequence by flashing the current snake and resets certain variables to default.
+_gameEnd:_ Completes the game over sequence by flashing the current snake and resets certain variables to default.
 
 **Demonstrations**
 
