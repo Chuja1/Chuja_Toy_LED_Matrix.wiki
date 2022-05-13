@@ -32,7 +32,7 @@ The overall design uses 6 data pins from the arduino and is powered solely by th
 
 INSERT IMAGES OF DESIGN HERE
 
-"Code Design"
+**"Code Design"**
 
 Note that I did not use any resources on how to emulate snake on an Arduino IDE. All code is original and any similarities to online references are merely coincidence.
 
@@ -48,7 +48,7 @@ checks: used to check if the snake ate food, touched the kill barrier, or touche
 
 gameEnd: Completes the game over sequence by flashing the current snake and resets certain variables to default.
 
-**Demonstrations:**
+**Demonstrations**
 
 First Tilt Sensor Demo:
 
