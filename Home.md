@@ -31,6 +31,9 @@ The game uses an arduino uno rev 3 as the microcontroller of choice for the led 
 The overall design uses 6 data pins from the arduino and is powered solely by the arduino. The setup consists of a single push button and 4 tilt switches utilized as inputs for the microcontroller, and one output pin used to send data to the led matrix. The "lollipop" controller consists of two small cardboard boxes. On four sides of one box, the switches are taped on laterally with each other to surround the exterior of the box. The second box has a thin protruding from it that is taped down. The rod is used to hold the controller and both boxes are taped together to create a controller that can easily trigger the tilt sensors individually. Images of the layout and controller can be seen below.
 
 INSERT IMAGES OF DESIGN HERE
+![LollipopController](https://user-images.githubusercontent.com/98716634/168402164-234802b4-9ff0-4f5e-b4bf-b10cbde7d1aa.jpg)
+![LEDMatrix](https://user-images.githubusercontent.com/98716634/168402187-330327d3-ae36-45ba-85b5-adb6a9e5ec0f.jpg)
+
 
 **"Code Design"**
 
@@ -50,11 +53,11 @@ _gameEnd:_ Completes the game over sequence by flashing the current snake and re
 
 **Demonstrations**
 
-First Tilt Sensor Demo:
+First Tilt Sensor Demo: https://youtu.be/Z01Ras-jwlg
 
-Lollipop Controller Demo:
+Lollipop Controller Demo: https://youtu.be/TKX2oWch5CM
 
-Full Gameplay Demo:
+Full Gameplay Demo: https://youtu.be/b30do5NXetw
 
 **Improvements**
 
